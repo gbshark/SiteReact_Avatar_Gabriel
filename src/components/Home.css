@@ -1,0 +1,21 @@
+.banner {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+.grid-news {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 25px;
+  margin: 50px 0;
+}
+.card {
+  background: linear-gradient(145deg, #051923, #0a2d3e);
+  border: 1px solid #00a896;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+.card h3 { color: #00a896; margin-bottom: 10px; }
+.card p { color: #ade8f4; font-size: 0.9rem; }

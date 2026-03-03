@@ -1,0 +1,38 @@
+.header {
+  background-color: #051923; 
+  border-bottom: 2px solid #00a896;
+  padding: 1rem 0;
+}
+.menu-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ade8f4;
+}
+.logo span { color: #00a896; 
+}
+
+.nome {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #0a796f;
+}
+.nome span { 
+  color: #096a77; 
+  font-weight: bold;
+}
+.nav-criador {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.nav-criador a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s;
+}
+.nav-criador a:hover { color: #0c6f7c; }
